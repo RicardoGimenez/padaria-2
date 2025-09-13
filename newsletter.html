@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro/Newsletter</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="inicio1" href="index.html">Inicio</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Cadastro/Newsletter</h1>
+        <form>
+            <section class="nome">
+                <fieldset>
+                    <label >
+                        Nome Completo:
+                        <input type="text" required>
+                    </label><br><br>
+                    <label class="nome">
+                        Email:
+                        <input type="email" required>
+                    </label><br><br>
+                    <label>
+                        Telefone:
+                        <input type="tel" id="telefone" pattern="\(\d{2}\) \d{5}-\d{4}" placeholder="( )     -    "
+                            required>
+                    </label><br><br>
+                    <label>
+                        Data de Nascimento:
+                        <input type="date">
+                    </label>
+
+                </fieldset>
+            </section>
+            <section>
+                <fieldset>
+                    <label>
+                        Rua
+                        <input type="text" required>
+                    </label> <br><br>
+                    <label>
+                        Numero:
+                        <input type="number" required>
+                    </label><br><br>
+                    <label>
+                        Bairro
+                        <input type="text" required>
+                    </label><br><br>
+                    <label>
+                        CEP:
+                        <input type="text" name="CEP" id="CEP" pattern="[0-9]{5}-[0-9] {3}" placeholder="      -   "
+                            title="Digite o Cep " required>
+                    </label>
+                </fieldset>
+            </section>
+            <section class="preferencias">
+                <fieldset>
+
+                    <h2>Preferencias:</h2>
+
+                    <label>
+                        <input type="checkbox">
+                        Pães Artesanais
+                    </label><br><br>
+                    <label >
+                        <input type="checkbox">
+                        Doces e Bolos
+                    </label><br><br>
+                    <label >
+                        <input type="checkbox">
+                        Salgados
+                    </label><br><br>
+                    <label >
+                        <input type="checkbox">
+                        Produtos diet/light
+                    </label><br><br>
+                    <label >
+                        <input type="checkbox">
+                        Produtos integrais
+                    </label><br><br>
+
+                </fieldset>
+            </section>
+            <section>
+                <fieldset>
+                    <h2>Termos:</h2>
+                    <label >
+                        <input type="checkbox">
+                        Aceita receber promoções por email?
+                    </label><br><br>
+                    <label >
+                        <input type="checkbox">
+                        Aceita termos de uso?
+                    </label>
+                    
+                </fieldset>
+            </section>
+        </form>
+
+    </main>
+</body>
+
+</html>

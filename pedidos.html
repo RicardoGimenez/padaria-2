@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<header>
+    <nav>
+        <a class="inicio1" href="index.html">Inicio</a>
+    </nav>
+</header>
+
+<body>
+
+    <main>
+        <h1>Formulário de Pedidos Especiais</h1>
+        <!-- Form tag de Formulário -->
+        <form>
+            <Fieldset>
+                <!-- <label for="name">Nome Completo:</label> -->
+                <!-- <input type="text" id="Name"> -->
+                <label>
+                    Nome Completo
+                    <input type="text" required>
+                </label> <br> <br>
+                <label>
+                    Telefone:
+                    <input type="email">
+                </label> <br><br>
+                <label>
+                    Email:
+                    <input type="tel">
+                </label> <br><br>
+            </Fieldset>
+
+            <fieldset>
+                <section>
+                    <h2>Tipos de Produtos:</h2>
+                    <label>
+
+                        <input type="radio">
+                        Bolos
+
+                    </label> <br><br>
+                    <label>
+                        <input type="radio">
+                        Tortas
+                    </label><br><br>
+                    <label>
+                        <input type="radio">
+                        Salgados
+                    </label><br><br>
+
+                    <!-- a tag label é o descrição do input -->
+                    <label>
+                        Sabor / Recheio:
+                        <!-- select é a lista de opções -->
+                        <select name="sabores" id="" required>
+                            <!-- O required é uma forma obrigatória de validação -->
+                            <option value="">Selecione</option>
+                            <option value="">Chocolate</option>
+                            <option value="">Baunilha</option>
+                            <option value="">Morango</option>
+                            <option value="">Sensação</option>
+                            <option value="">Ninho</option>
+                            <option value="">Outros</option>
+                        </select> <br><br>
+                        <h2>Tamanhos:</h2>
+                        <label>
+                            <input type="radio">
+                            Pequeno
+                        </label><br><br>
+                        <label>
+                            <input type="radio">
+                            Médio
+                        </label><br><br>
+                        <label>
+                            <input type="radio">
+                            Grande
+                        </label><br><br>
+                        <label>
+                            <input type="date" required>
+                        </label> <br><br>
+                </section>
+                <section>
+                    <label>
+                        Observações Especiais:
+                        <textarea name="" id=""></textarea>
+                        <!-- textarea campo para váreas linhas -->
+                    </label> <br><br>
+                </section>
+                <label >
+                    Orçamento Máximo
+                    <input type="number">
+                </label>
+                <br><br>
+                <button type="submit">Enviar</button>
+
+            </fieldset>
+        </form>
+    </main>
+
+</body>
+
+</html>

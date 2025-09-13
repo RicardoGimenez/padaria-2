@@ -1,0 +1,138 @@
+/* seletor{dentro das chaves usaremos propiedade:valor
+} 
+*/
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'); 
+  /* trouxe uma fonte */
+body{
+ font-family: "Poppins", sans-serif;
+}
+/* aplicando a tipo da fonte : poppins, sans-serif */
+
+h1{
+    color: chocolate;
+    font-family: "Montserrat", sans-serif;
+
+}
+.superior{
+  background-color: coral;
+display: flex;
+    /* alinha os itens um ao lado do outro */
+   justify-content: space-around;
+   list-style: none;
+   padding: 20px;
+   color: black;
+}
+body {
+  color: black; /* cor do texto */
+  background-color: darkkhaki;/* cor de fundo */
+}
+.história{
+  text-align: center;
+  padding: 10px;
+  background-color: chocolate;
+}
+.produtos{
+  text-align: center;
+  padding: 10px;
+  
+}
+.compromisso{
+  text-align: center;
+  padding: 10px;
+  background-color: chocolate;
+
+}
+.localização{
+  text-align: center;
+  padding: 10px;
+  background-color: chocolate;
+
+}
+.titulo{
+  text-align: center;
+
+}
+.img1{
+ display: block;
+  margin: 0 auto;
+  border: solid 5px;
+  padding: 10px;
+
+}
+.video1{
+  display: block;
+  margin: 0 auto;
+  width: 70%;
+}
+.video2{
+  display: block;
+  margin: 0 auto; 
+  padding: 5px; 
+}
+.horarios{
+  background-color: coral;
+  padding: 10px;
+  text-align: justify;
+  padding: 10px;
+
+}
+.cardapio{
+  width: 500px;              /* largura */
+  height: 500px;             /* altura */
+  background-color: chocolate; /* cor de fundo */
+  border: 2px solid black;   /* borda */
+  padding: 20px;             /* espaço interno */
+  margin: 30px auto; 
+  text-align: justify;
+  border-radius: 10%;
+  
+  }
+  .titulo2{
+    background-color: black;
+    /* coolocar outra cor */
+  }
+  .titulo3{
+    background-color: black;
+  }
+  .horario2{
+  width:500px;          /* largura */
+  height:150px;             /* altura */
+  background-color: chocolate; /* cor de fundo */
+  border: 2px solid black;   /* borda */
+  padding: 20px;             /* espaço interno */
+  margin: 30px auto; 
+  text-align: justify;
+  border-radius: 10%;
+  }
+  .color{
+    color: black;
+  }
+  .contato{
+    text-align: center;
+  }
+  .endereço{
+    text-align: center;
+  }
+
+  .formulario{
+    background-color: chocolate;
+  }
+  .inicio1{
+    color: black;
+  }
+  .dados1{
+    background-color: chocolate
+    ;
+  }
+  .avaliação{
+    background-color: chocolate
+    ;
+  }
+  .nome{
+    background-color: chocolate;
+    
+  }
+  .preferencias{
+    background-color: chocolate;
+  }
+  

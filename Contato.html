@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head >
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head >
+
+
+<body>
+
+<header>
+    <nav>
+        <a class="inicio1" href="index.html">Inicio</a>
+    </nav>
+</header>
+    <main>
+        <h1 class="fomulario">Formulário de Contato Geral</h1>
+        <!-- Form tag de Formulário -->
+        <section class="dados1">
+        <form>
+            <Fieldset>
+                <!-- <label for="name">Nome Completo:</label> -->
+                <!-- <input type="text" id="Name"> -->
+                <label>
+                    Nome Completo
+                    <input type="text">
+                </label> <br> <br>
+                <label>
+                    Email:
+                    <input type="email">
+                </label> <br><br>
+                <label>
+                    Telefone
+                    <input type="tel">
+                </label> <br><br>
+                <!-- a tag label é o descrição do input -->
+                <label>
+                    Assunto:
+                    <!-- select é a lista de opções -->
+                    <select name="ingresso" id="" required>
+                        <!-- O required é uma forma obrigatória de validação -->
+                        <option value="">Selecione</option>
+                        <option value="">Informações gerais</option>
+                        <option value="">Reclamação</option>
+                        <option value="">Sugestão</option>
+                        <option value="">Elogio</option>
+                        <option value="">Pedido Especial</option>
+                        <option value="">Outros</option>
+                    </select>
+                </label> <br><br>
+                <label>
+                    Mensagens:
+                    <textarea name="" id=""></textarea>
+                    <!-- textarea campo para váreas linhas -->
+                </label> <br><br>
+                <button type="submit">Enviar</button>
+
+            </Fieldset>
+        </form>
+        </section>
+    </main>
+</body>
+
+</html>
